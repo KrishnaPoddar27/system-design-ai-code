@@ -192,33 +192,6 @@ Try these prompts with an AI coding assistant:
 
 Always review, run, and understand AI suggestions before keeping them.
 
-## 9. First GitHub upload
-
-1. Sign in at [GitHub](https://github.com/).
-2. Select **New repository**.
-3. Name it `system-design-ai-code`.
-4. Choose Public if you want others to view it.
-5. Create the repository.
-6. Select **Add file → Upload files**.
-7. Upload the contents of this project folder (not just the ZIP file).
-8. Commit with the message `Add practical system design starter project`.
-
-A **commit** is a saved snapshot of your changes. Use clear messages such as `Add task update endpoint` or `Improve input validation`.
-
-## 10. Next learning tasks
-
-- [ ] Run the API and try every endpoint.
-- [ ] Read each Python file and explain its role.
-- [ ] Run the automated tests.
-- [ ] Add a task-priority field.
-- [ ] Add filtering for completed and pending tasks.
-- [ ] Add logging.
-- [ ] Draw an updated architecture diagram.
-- [ ] Learn authentication before exposing the API publicly.
-- [ ] Compare your own improvements with AI suggestions.
-
-## Learning goal
-
 I want to learn how to design a small software system, understand AI-generated code, identify weaknesses, improve the architecture, and verify changes with tests.
 
 **Learning principle: Use AI to learn faster, not to avoid learning.**
